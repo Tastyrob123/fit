@@ -1,1 +1,1 @@
-https://combine-hollywood-consultation-federal.trycloudflare.com
+https://api.trycloudflare.com
