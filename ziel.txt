@@ -1,1 +1,1 @@
-https://petition-magical-dating-vast.trycloudflare.com
+https://api.trycloudflare.com
