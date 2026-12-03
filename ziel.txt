@@ -1,1 +1,1 @@
-https://mixed-plain-por-focused.trycloudflare.com
+https://api.trycloudflare.com
