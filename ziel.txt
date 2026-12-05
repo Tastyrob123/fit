@@ -1,1 +1,1 @@
-https://warehouse-worm-dsc-digital.trycloudflare.com
+https://api.trycloudflare.com
