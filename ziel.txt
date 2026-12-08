@@ -1,1 +1,1 @@
-https://laptops-occasional-gotta-passenger.trycloudflare.com
+https://api.trycloudflare.com
