@@ -1,1 +1,1 @@
-https://taxation-nested-switches-knitting.trycloudflare.com
+https://api.trycloudflare.com
