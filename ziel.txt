@@ -1,1 +1,1 @@
-https://face-quite-spray-stating.trycloudflare.com
+https://api.trycloudflare.com
