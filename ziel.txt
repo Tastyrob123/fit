@@ -1,1 +1,1 @@
-https://education-favourite-assuming-maximize.trycloudflare.com
+https://api.trycloudflare.com
